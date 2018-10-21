@@ -1,83 +1,84 @@
-## Test case 1.1, Todo fältet finns inte utloggad
+## Test case 1.1, The todo field is not accessible unauthorized
 
-### Förkrav
- - Du har befinner dig på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
+### Prerequisite
+ - You're at [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
 
-### Utförande:
- 1. Se till att vara utloggad.
+### Input:
+ 1. Make sure to not be logged in.
 
-### Förväntat resultat:
- - Det finns inget fält för att lägga till en todo.
-
----
-
-## Test case 1.2, Lägg till en ny todo
-
-### Förkrav
- - Du har utfört [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
-
-### Utförande:
-1. Skriv `Testa todo` i fältet `Task:`
-2. Tryck på `Add todo`
-
-### Förväntat resultat:
- - `Task`-fältet töms
- - En ny todo med texten `Testa todo` visas längst upp under titeln `Your todos`
+### Output:
+ - There is not `Add a todo` field.
 
 ---
 
-## Test case 1.3, Lägg till en ny todo med `enter`
+## Test case 1.2, Add a new todo
 
-### Förkrav
-   - Du har utfört [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
+### Prerequisite
+ - You have performed [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
 
-### Utförande:
-1. Skriv `Testa enter todo` i fältet `Task:`
-2. Tryck på din `enter`-tangent på tangentbordet.
+### Input:
+1. Write `Test todo` in the field `Task:`
+2. Press `Add todo`
 
-### Förväntat resultat:
- - `Task`-fältet töms
- - En ny todo med texten `Testa enter todo` visas längst upp under titeln `Your todos`
-
----
-
-## Test case 1.4, Kan inte lägga till en tom todo
-
-### Förkrav
-   - Du har utfört [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
-
-### Utförande:
-1. Lämna fältet `Task:` tomt
-2. Tryck på `Add todo`
-
-### Förväntat resultat:
- - Todo-listan är oförändrad.
+### Output:
+ - The `Task:` field is empty
+ - A new todo with the text `Test todo` is shown directly under the headline `Your todos`
 
 ---
 
-## Test case 1.5, Ignorera todos med bara whitespace
+## Test case 1.3, Add todo with the `return` key
 
-### Förkrav
-   - Du har utfört [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
+### Prerequisite
+   - You have performed [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
 
-### Utförande:
-1. Tryck på mellan slag 4 gånger i `Task:`-fältet.
-2. Tryck på `Add todo`
+### Input:
+1. Write `Test enter todo` in the `Task:` field
+2. Press the `return`/`enter` key on your keyboard.
 
-### Förväntat resultat:
- - Todo-listan är oförändrad.
+### Output:
+ - The `Task:` field is empty
+ - A new todo with the text `Test enter todo` is shown directly under the headline `Your todos`
 
 ---
 
-## Test case 1.6, Ignorera taggar
+## Test case 1.4, Can't add an empty todo
 
-### Förkrav
-   - Du har utfört [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
+### Prerequisite
+   - You have performed [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
 
-### Utförande:
-1. Skriv in `<b>hej</b>``Task:`-fältet.
-2. Tryck på `Add todo`
+### Input:
+1. Leave the `Task:` field empty
+2. Press `Add todo`
 
-### Förväntat resultat:
- - En ny todo med texten `hej` utan `<b></b>` visas.
+### Output:
+ - The todo list is unaltered.
+
+---
+
+## Test case 1.5, Don't add todos with only whitespace
+
+### Prerequisite
+   - You have performed [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
+
+### Input:
+1. Select the `Task:` field
+1. Press the spacebar 4 times
+2. Press `Add todo`
+
+### Output:
+ - The todo list is unaltered.
+
+---
+
+## Test case 1.6, Ignore tags
+
+### Prerequisite
+   - You have performed [Test case 1.7](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/TestCases.md#test-case-17-successful-login-with-correct-username-and-password) på [1dv610.antonstrand.se](http://1dv610.antonstrand.se/).
+
+### Input:
+1. Write `<b>hello</b>` in the `Task:` field.
+2. Press `Add todo`
+
+### Output:
+ - A new todo with the text `hello` without `<b></b>` is listed.
 
