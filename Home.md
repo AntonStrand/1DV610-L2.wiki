@@ -12,3 +12,5 @@ It is a todo app and you can find it here: [1dv610.antonstrand.se](http://1dv610
 
 - [Test for Use case 1](https://github.com/AntonStrand/1DV610-L2/wiki/Test-case---UC1)
 - [Test for Use case 2](https://github.com/AntonStrand/1DV610-L2/wiki/Test-case---UC2)
+- [Test for Use case 2](https://github.com/AntonStrand/1DV610-L2/wiki/Test-case---UC3)
+
