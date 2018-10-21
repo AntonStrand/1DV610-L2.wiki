@@ -1,4 +1,4 @@
-This is a todo app.
+Det här är en todo-app som du kan se live här: [1dv610.antonstrand.se](http://1dv610.antonstrand.se/)
 
 ## Use cases
 1. [UC1 Lägga till en todo](https://github.com/AntonStrand/1DV610-L2/wiki/UC1-L%C3%A4gg-till-en-todo)
